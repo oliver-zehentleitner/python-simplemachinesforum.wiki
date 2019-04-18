@@ -2,4 +2,4 @@
 `pip install simplemachinesforum`
 
 ### Upgrade:
-'pip install simplemachinesforum --upgrade`
+`pip install simplemachinesforum --upgrade`
