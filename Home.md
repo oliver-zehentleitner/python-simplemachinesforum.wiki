@@ -4,4 +4,4 @@ Welcome to the python-simplemachinesforum wiki!
 * [How to](How-to)
 
 ### Documentation:
-* [new_topic()](Documentation:-new_topic)
+* [new_topic](Documentation:-new_topic)
