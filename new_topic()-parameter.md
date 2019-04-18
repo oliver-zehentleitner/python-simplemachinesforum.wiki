@@ -10,7 +10,7 @@
 xx = Standard
 thumbup = Thumb Up
 thumbdown = Thumb Down
-exclamation Exclamation point
+exclamation = Exclamation point
 question = Question mark
 lamp = Lamp
 smiley = Smiley
