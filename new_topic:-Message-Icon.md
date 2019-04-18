@@ -1,4 +1,4 @@
-'''
+```
 xx = Standard
 thumbup = Thumb Up
 thumbdown = Thumb Down
@@ -11,4 +11,4 @@ cheesy = Cheesy
 wink = Wink
 grin = Grin
 sad = Sad
-'''
+```
