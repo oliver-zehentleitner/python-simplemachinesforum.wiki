@@ -1,4 +1,4 @@
-# new_topic(board, subject, msg, icon="xx", notify=0, lock=0, sticky=0)
+## new_topic(board, subject, msg, icon="xx", notify=0, lock=0, sticky=0)
 `board` = board_id (int)
 `subject` = subject (str)
 `msg` = message (str)
